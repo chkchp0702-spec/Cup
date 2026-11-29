@@ -1,8 +1,8 @@
 ﻿C,A,N,S,L,I,M,n_pass,verdict,name,ticker,market,last,pivot
 pass,pass,pass,pass,pass,pass,fail,6,fail,TSE7747,7747.T,JP,4202.0,4331.33
-pass,fail,pass,pass,pass,unknown,fail,4,fail,디케이티,290550.KQ,KR,35650.0,34984.95
+pass,fail,pass,pass,pass,fail,fail,4,fail,디케이티,290550.KQ,KR,35650.0,34984.95
 pass,pass,pass,pass,pass,pass,fail,6,fail,코스맥스,192820.KS,KR,315000.0,313313.0
-fail,fail,pass,pass,fail,unknown,fail,2,fail,BancFirst Corporation - Common Stock,BANF,US,121.78,122.33
+fail,fail,pass,pass,fail,pass,fail,3,fail,BancFirst Corporation - Common Stock,BANF,US,121.78,122.33
 unknown,fail,pass,pass,fail,pass,unknown,3,fail,宏发股份,600885.SS,CN,35.52,35.42
 fail,fail,pass,pass,fail,pass,fail,3,fail,Cincinnati Financial Corporation - Com,CINF,US,193.12,195.92
 fail,fail,pass,pass,fail,fail,fail,2,fail,Liberty Media Corporation - Series A C,FWONA,US,103.54,106.63
