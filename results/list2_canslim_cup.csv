@@ -31,7 +31,7 @@ fail,fail,pass,pass,fail,pass,fail,3,fail,Southern Company (The) Common Stock,SO
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE2579,2579.T,JP,4385.0,4719.71
 fail,fail,pass,pass,fail,fail,fail,2,fail,"Southwest Gas Holdings, Inc. Common St",SWX,US,83.03,93.57
 unknown,fail,pass,fail,fail,pass,fail,2,fail,CITIC BANK,0998.HK,HK,7.88,8.58
-unknown,fail,pass,pass,pass,pass,unknown,4,fail,模塑科技,000700.SZ,CN,16.92,18.27
+unknown,fail,pass,pass,pass,pass,fail,4,fail,模塑科技,000700.SZ,CN,16.92,18.27
 fail,fail,pass,pass,fail,fail,fail,2,fail,Ferguson Enterprises Inc. Common Stock,FERG,US,248.33,265.56
 fail,fail,pass,pass,pass,pass,fail,4,fail,TSE4768,4768.T,JP,4104.0,4416.41
 fail,fail,pass,pass,fail,fail,fail,2,fail,Tanger Inc. Common Stock,SKT,US,38.22,41.54
@@ -67,7 +67,7 @@ fail,fail,pass,pass,fail,fail,fail,2,fail,Aramark Common Stock,ARMK,US,58.65,60.
 unknown,fail,pass,pass,pass,pass,fail,4,fail,Zeta Global Holdings Corp. Class A Com,ZETA,US,34.2,37.31
 unknown,unknown,pass,pass,pass,fail,fail,3,fail,"Guardant Health, Inc. - Common Stock",GH,US,162.03,183.69
 fail,fail,pass,pass,fail,fail,fail,2,fail,Pinnacle West Capital Corporation Comm,PNW,US,96.95,106.88
-unknown,fail,pass,pass,fail,pass,fail,3,fail,"DuPont de Nemours, Inc. Common Stock",DD,US,154.78,156.12
+fail,fail,pass,pass,fail,pass,fail,3,fail,"DuPont de Nemours, Inc. Common Stock",DD,US,154.78,156.12
 fail,fail,pass,pass,fail,pass,fail,3,fail,Enterprise Products Partners L.P. Comm,EPD,US,36.02,39.73
 fail,fail,pass,pass,fail,pass,fail,3,fail,AFLAC Incorporated Common Stock,AFL,US,117.03,125.82
 fail,fail,pass,pass,fail,pass,fail,3,fail,Illinois Tool Works Inc. Common Stock,ITW,US,274.45,290.79
@@ -123,7 +123,7 @@ fail,fail,pass,pass,pass,pass,fail,4,fail,"Copa Holdings, S.A. Class A Common St
 fail,fail,pass,pass,fail,pass,fail,3,fail,Johnson & Johnson Common Stock,JNJ,US,258.48,272.63
 pass,fail,pass,pass,fail,pass,fail,4,fail,Nucor Corporation Common Stock,NUE,US,251.41,270.29
 unknown,fail,pass,pass,fail,pass,fail,3,fail,TSE8424,8424.T,JP,4118.0,4477.47
-pass,pass,pass,pass,fail,pass,unknown,5,fail,瑞芯微,603893.SS,CN,211.33,234.67
+pass,pass,pass,pass,fail,pass,fail,5,fail,瑞芯微,603893.SS,CN,211.33,234.67
 fail,pass,pass,pass,pass,pass,fail,5,fail,TSE2820,2820.T,JP,8420.0,8368.36
 fail,fail,pass,pass,fail,pass,fail,3,fail,Chubb Limited  Common Stock,CB,US,356.23,360.2
 fail,fail,pass,pass,pass,fail,fail,3,fail,Liberty Media Corporation - Series A C,FWONA,US,109.85,106.63
