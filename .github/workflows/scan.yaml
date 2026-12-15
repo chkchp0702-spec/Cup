@@ -836,6 +836,94 @@ jobs:
 
           detect = detect_cup_any if IS_CUP else detect_gap
 
+          # =============================================================================
+          #  🆕 IPO 바닥 (12/16 사용자 「앤트로픽은 컵 아니니?」→「추가해」)
+          #   상장 150거래일 미만은 컵 검사에서 빠진다(앞 상승·상대강도를 못 잼).
+          #   오닐 IPO 바닥: 상장 뒤 첫 고점 → 8~50% 눌림 → 2주 이상 바닥 → 첫 고점 근처로 회복·돌파.
+          #   단계: 「IPO바닥」 = 첫 고점 −15%~+10%(돌파 15일 이내) · 「IPO바닥형성중」 = −35%~−15% 이면서 바닥에서 +5% 이상 올라옴
+          # =============================================================================
+          IPO = dict(min_bars=15, max_bars=150, base_min=10, depth_lo=.08, depth_hi=.50,
+                     near_lo=-.15, near_hi=.10, form_lo=-.35, bo_days=15, off_bottom=.05)
+          IPOR = []           # IPO 바닥 결과 (list_ipo_base.csv)
+
+
+          def detect_ipo_base(df, tk, mkt, minp, minvol=0):
+              try:
+                  df = df.dropna(subset=["high", "low", "close", "volume"])
+              except Exception:
+                  return None
+              n = len(df)
+              if not (IPO["min_bars"] <= n < IPO["max_bars"]):
+                  return None
+              h, l, c, v = (df[x].to_numpy(float) for x in ("high", "low", "close", "volume"))
+              last = float(c[-1])
+              if last < minp:
+                  return None
+              advol = float(np.nanmean(c[-min(50, n):] * v[-min(50, n):]))
+              if minvol and advol < minvol:
+                  return None
+              # 첫 고점: 바닥을 만들 시간이 남는(오늘부터 base_min 일 전 이전) 구간의 최고가
+              last_li = n - IPO["base_min"]
+              if last_li < 1:
+                  return None
+              li = int(np.argmax(h[:last_li]))
+              piv = float(h[li])
+              bo_i = next((j for j in range(li + 1, n) if c[j] > piv * 1.001), None)
+              end = bo_i if bo_i is not None else n
+              if end - li < IPO["base_min"]:
+                  return None
+              bi = li + 1 + int(np.argmin(l[li + 1:end])) if end - li > 1 else li
+              bv = float(l[bi])
+              depth = 1 - bv / piv
+              if not (IPO["depth_lo"] <= depth <= IPO["depth_hi"]) or bi - li < 2:
+                  return None
+              d = last / piv - 1
+              days_bo = (n - 1 - bo_i) if bo_i is not None else None
+              if bo_i is not None:
+                  if days_bo > IPO["bo_days"] or d > IPO["near_hi"] or d < -0.03:
+                      return None
+                  stage = "IPO바닥"
+              elif d >= IPO["near_lo"]:
+                  stage = "IPO바닥"
+              elif d >= IPO["form_lo"] and last >= bv * (1 + IPO["off_bottom"]):
+                  stage = "IPO바닥형성중"
+              else:
+                  return None
+              dts = df.index
+              st = 0
+              CHART["ipo:" + tk] = dict(kind="ipo", c=np.asarray(c[st:], dtype=np.float32), li=li, bi=bi,
+                                        bo=bo_i, piv=piv)
+              return dict(ticker=tk, market=mkt, name="", pattern=stage, last=round(last, 2), pivot=round(piv, 2),
+                          dist=round(d * 100, 2), depth=round(depth * 100, 1),
+                          weeks=round((end - li) / 5, 1), bars=n, ipo_day=str(dts[0].date()),
+                          hi_day=str(dts[li].date()), low_day=str(dts[bi].date()),
+                          broke=bool(bo_i is not None), days_bo=days_bo,
+                          bo_date=str(dts[bo_i].date()) if bo_i is not None else "",
+                          off_low=round((last / bv - 1) * 100, 1), advol=round(advol, 0))
+
+
+          def save_ipo():
+              """IPO 바닥 결과 저장 — 컵 결과가 0건이어도 따로 남긴다."""
+              try:
+                  cols = ["종목명", "코드", "시장", "패턴", "현재가", "매수기준가", "기준가까지%", "바닥깊이%",
+                          "바닥기간주", "상장일", "상장거래일", "첫고점일", "바닥일", "바닥대비%", "돌파", "돌파일", "돌파후일수", "거래대금"]
+                  rows_ = [[r["name"], r["ticker"], r["market"], r["pattern"], r["last"], r["pivot"], r["dist"], r["depth"],
+                            r["weeks"], r["ipo_day"], r["bars"], r["hi_day"], r["low_day"], r["off_low"], r["broke"],
+                            r["bo_date"], r["days_bo"], r["advol"]] for r in IPOR]
+                  rows_.sort(key=lambda x: (x[3] != "IPO바닥", -float(x[6])))
+                  pd.DataFrame(rows_, columns=cols).to_csv("results/list_ipo_base.csv", index=False, encoding="utf-8-sig")
+                  _cj = {}
+                  for r in IPOR:
+                      _d = CHART.get("ipo:" + r["ticker"])
+                      if _d:
+                          _cj[r["ticker"]] = {k: ([round(float(x), 4) for x in v] if hasattr(v, "__len__") and not isinstance(v, str) else v)
+                                              for k, v in _d.items()}
+                  json.dump(_cj, open("results/charts_ipo.json", "w", encoding="utf-8"), separators=(",", ":"))
+                  log(f"🆕 IPO 바닥 {sum(1 for r in IPOR if r['pattern']=='IPO바닥')}종목 · 형성중 {sum(1 for r in IPOR if r['pattern']!='IPO바닥')}종목 저장")
+              except Exception as _e:
+                  log(f"IPO 바닥 저장 실패 {_e}")
+
+
 
           # =============================================================================
           #  캔슬림
@@ -1711,6 +1799,14 @@ jobs:
                                       continue
                                   d = d.dropna(how="all").rename(columns=str.lower)
                                   if len(d) < 150:
+                                      if IS_CUP and len(d) >= IPO["min_bars"]:      # 🆕 상장 초기주 → IPO 바닥 따로 검사
+                                          try:
+                                              ip_ = detect_ipo_base(d, tk, code, minp, minvol)
+                                              if ip_:
+                                                  ip_["name"] = meta[tk]
+                                                  IPOR.append(ip_)
+                                          except Exception:
+                                              pass
                                       nd += 1
                                       continue
                                   alive.append((tk, meta[tk]))
@@ -1757,6 +1853,8 @@ jobs:
 
               res = pd.DataFrame(rows)
               log(f"스캔 종료 — {len(res)}건")
+              if IS_CUP:
+                  save_ipo()
 
               l1 = l2 = pd.DataFrame()
               TOP30, COND_STAT = [], []
