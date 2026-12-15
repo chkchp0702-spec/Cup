@@ -843,7 +843,7 @@ jobs:
           #   단계: 「IPO바닥」 = 첫 고점 −15%~+10%(돌파 15일 이내) · 「IPO바닥형성중」 = −35%~−15% 이면서 바닥에서 +5% 이상 올라옴
           # =============================================================================
           IPO = dict(min_bars=15, max_bars=150, base_min=10, depth_lo=.08, depth_hi=.50,
-                     near_lo=-.15, near_hi=.10, form_lo=-.35, bo_days=15, off_bottom=.05)
+                     near_lo=-.15, near_hi=.10, form_lo=-.35, bo_days=15, off_bottom=.05, rec_half=.5)
           IPOR = []           # IPO 바닥 결과 (list_ipo_base.csv)
 
 
@@ -883,8 +883,8 @@ jobs:
                   if days_bo > IPO["bo_days"] or d > IPO["near_hi"] or d < -0.03:
                       return None
                   stage = "IPO바닥"
-              elif d >= IPO["near_lo"]:
-                  stage = "IPO바닥"
+              elif d >= IPO["near_lo"] and (last - bv) >= (piv - bv) * IPO["rec_half"] and bi <= n - 3:
+                  stage = "IPO바닥"           # 12/16 눈 검사: 얕은 눌림 바닥에 그대로 붙어 있는 것(VYLR·6935.HK)은 「근처」가 아님 → 눌린 폭의 절반 이상 되찾아야
               elif d >= IPO["form_lo"] and last >= bv * (1 + IPO["off_bottom"]):
                   stage = "IPO바닥형성중"
               else:

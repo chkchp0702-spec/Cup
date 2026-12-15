@@ -7,6 +7,11 @@ name: 🆕 IPO 바닥만 빠르게 (수동)
 
 on:
   workflow_dispatch:
+    inputs:
+      check:
+        description: "왜 안 잡혔나 — 종목코드(공백 구분, 예: ANT). 넣으면 그 종목만 보고 결과는 올리지 않음"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -26,6 +31,8 @@ jobs:
           python-version: "3.11"
       - run: pip install -q "numpy<2.3" "pandas>=2.2,<3" "yfinance>=0.2.60" pyyaml curl_cffi
       - name: IPO 바닥 스캔
+        env:
+          CHECK: ${{ inputs.check }}
         run: |
           cat > ipo_run.py << 'PYTHON_EOF'
           import json, time, math, yaml, numpy as np, pandas as pd, yfinance as yf
@@ -40,6 +47,21 @@ jobs:
           block = textwrap.dedent(src[a:b])
           G = dict(np=np, pd=pd, json=json, log=log, CHART={})
           exec(block, G)
+          import os
+          CHK = os.environ.get("CHECK", "").replace(",", " ").split()
+          if CHK:
+              d0 = yf.download(CHK, period="1y", group_by="ticker", auto_adjust=False, progress=False)
+              for tk in CHK:
+                  d = (d0[tk] if isinstance(d0.columns, pd.MultiIndex) else d0).dropna(how="all").rename(columns=str.lower)
+                  print(f"===== {tk}: {len(d)}거래일 (상장 {d.index[0].date() if len(d) else '-'})")
+                  print(d[["open", "high", "low", "close", "volume"]].round(2).tail(40).to_string())
+                  h, c = d["high"].to_numpy(float), d["close"].to_numpy(float); n = len(d)
+                  if n >= G["IPO"]["min_bars"]:
+                      li = int(np.argmax(h[:n - G["IPO"]["base_min"]])); piv = h[li]
+                      bo = next((j for j in range(li + 1, n) if c[j] > piv * 1.001), None)
+                      print(f"첫 고점 {d.index[li].date()} {piv:.2f} · 돌파 {d.index[bo].date() if bo is not None else '-'} · 바닥 길이 {(bo if bo is not None else n) - li}일 (최소 {G['IPO']['base_min']}) · 지금 {c[-1]/piv*100-100:+.1f}%")
+                  print("결과:", G["detect_ipo_base"](d, tk, "US", 0, 0))
+              raise SystemExit(0)
           MKT = [("KR", 5000, 2e9), ("US", 5, 5e6), ("HK", 3, 2e7), ("JP", 500, 2e8), ("CN", 5, 5e7)]
           for code, minp, minvol in MKT:
               try:
@@ -93,6 +115,7 @@ jobs:
           PYTHON_EOF
           python ipo_run.py
       - name: 결과 올리기
+        if: inputs.check == ''
         run: |
           git config user.name github-actions
           git config user.email actions@github.com
