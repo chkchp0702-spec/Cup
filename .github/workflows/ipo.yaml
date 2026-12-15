@@ -1,0 +1,101 @@
+name: 🆕 IPO 바닥만 빠르게 (수동)
+
+# 12/16 사용자 「앤트로픽은 컵 아니니?」→「추가해」→「지금 눈검사부터 해서 맞으면 올려」
+# 본 스캔(scan.yaml)을 다시 돌리지 않고, 상장 150거래일 미만 종목의 IPO 바닥만 본다.
+# 검출 코드는 scan.yaml 안의 IPO 블록(IPO = dict … save_ipo)을 그대로 꺼내 써서 기준이 하나로 유지된다.
+# 결과: results/list_ipo_base.csv, results/charts_ipo.json 만 바꾼다(다른 결과 파일은 건드리지 않음).
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cup-ipo
+  cancel-in-progress: false
+
+jobs:
+  ipo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q "numpy<2.3" "pandas>=2.2,<3" "yfinance>=0.2.60" pyyaml curl_cffi
+      - name: IPO 바닥 스캔
+        run: |
+          cat > ipo_run.py << 'PYTHON_EOF'
+          import json, time, math, yaml, numpy as np, pandas as pd, yfinance as yf
+          T0 = time.time()
+          log = lambda m: print(f"[{(time.time()-T0)/60:5.1f}분] {m}", flush=True)
+          y = yaml.safe_load(open(".github/workflows/scan.yaml", encoding="utf-8"))
+          src = next(s["run"] for s in y["jobs"]["scan"]["steps"] if "PYTHON_EOF" in s.get("run", ""))
+          src = src.split("<< 'PYTHON_EOF'\n", 1)[1].split("\nPYTHON_EOF", 1)[0]
+          import textwrap
+          a = src.rfind("\n", 0, src.index("IPO = dict(")) + 1                       # IPO 블록 시작 줄
+          b = src.index("\n# ====", src.index("def save_ipo"))                       # 다음 구역(캔슬림) 직전까지
+          block = textwrap.dedent(src[a:b])
+          G = dict(np=np, pd=pd, json=json, log=log, CHART={})
+          exec(block, G)
+          MKT = [("KR", 5000, 2e9), ("US", 5, 5e6), ("HK", 3, 2e7), ("JP", 500, 2e8), ("CN", 5, 5e7)]
+          for code, minp, minvol in MKT:
+              try:
+                  uni = json.load(open(f"cache/universe_{code}.json", encoding="utf-8"))["u"]
+              except Exception as e:
+                  log(f"{code} 목록 없음 {e}"); continue
+              if code == "CN":
+                  uni = [p for p in uni if p[0][:3] not in ("300", "301", "302", "688", "689")]
+              meta = dict((t, n) for t, n in uni)
+              syms = list(meta)
+              log(f"{code} {len(syms):,}종목")
+              CH, found, short = 100, 0, 0
+              for ci in range(math.ceil(len(syms) / CH)):
+                  part = syms[ci * CH:(ci + 1) * CH]
+                  data = None
+                  for _a in range(3):
+                      try:
+                          data = yf.download(part, period="1y", group_by="ticker", auto_adjust=False, threads=True, progress=False)
+                          if data is not None and len(data):
+                              break
+                      except Exception:
+                          data = None
+                      time.sleep(20 * (_a + 1))
+                  if data is None or not len(data):
+                      continue
+                  multi = isinstance(data.columns, pd.MultiIndex)
+                  lv0 = set(data.columns.get_level_values(0)) if multi else set()
+                  for tk in part:
+                      try:
+                          if multi:
+                              if tk not in lv0:
+                                  continue
+                              d = data[tk]
+                          elif len(part) == 1:
+                              d = data
+                          else:
+                              continue
+                          d = d.dropna(how="all").rename(columns=str.lower)
+                          if not (G["IPO"]["min_bars"] <= len(d) < G["IPO"]["max_bars"]):
+                              continue
+                          short += 1
+                          r = G["detect_ipo_base"](d, tk, code, minp, minvol)
+                          if r:
+                              r["name"] = meta[tk]
+                              G["IPOR"].append(r); found += 1
+                      except Exception:
+                          pass
+                  time.sleep(0.5)
+              log(f"  {code}: 상장 초기 {short}종목 중 IPO 바닥 {found}")
+          G["save_ipo"]()
+          PYTHON_EOF
+          python ipo_run.py
+      - name: 결과 올리기
+        run: |
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add results/list_ipo_base.csv results/charts_ipo.json 2>/dev/null || true
+          git diff --staged --quiet || git commit -m "🆕 IPO 바닥 $(TZ=Asia/Seoul date '+%m/%d %H:%M')"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 10; done
