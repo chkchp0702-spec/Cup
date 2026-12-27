@@ -146,6 +146,6 @@ fail,fail,pass,pass,fail,pass,pass,4,fail,"Ryder System, Inc. Common Stock",R,US
 fail,pass,pass,pass,pass,pass,pass,6,fail,Aveanna Healthcare Holdings Inc. - Com,AVAH,US,13.04,13.76
 fail,pass,pass,pass,fail,pass,pass,5,fail,"Autoliv, Inc. Common Stock",ALV,US,119.83,123.54
 pass,pass,pass,pass,fail,pass,pass,6,fail,Heico Corporation Common Stock,HEI,US,348.14,352.34
-pass,pass,pass,pass,fail,pass,fail,5,fail,瑞芯微,603893.SS,CN,213.21,234.67
+pass,pass,pass,pass,fail,pass,unknown,5,fail,瑞芯微,603893.SS,CN,213.21,234.67
 fail,fail,pass,pass,fail,pass,pass,4,fail,Canadian National Railway Company Comm,CNI,US,123.35,128.19
 unknown,fail,pass,pass,fail,pass,fail,3,fail,HKT-SS,6823.HK,HK,12.04,12.69
