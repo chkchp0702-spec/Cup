@@ -1,20 +1,17 @@
 ﻿C,A,N,S,L,I,M,n_pass,verdict,name,ticker,market,last,pivot
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE7283,7283.T,JP,2298.0,2257.25
-unknown,unknown,pass,pass,fail,unknown,fail,2,fail,Biglari Holdings Inc. Class B Common S,BH,US,430.14,429.43
-fail,fail,pass,pass,pass,pass,fail,4,fail,TSE3040,3040.T,JP,4030.0,3833.83
-pass,unknown,pass,pass,pass,unknown,fail,4,fail,NHN,181710.KS,KR,79000.0,89189.1
-fail,fail,pass,pass,pass,fail,fail,3,fail,"The Chefs' Warehouse, Inc. - Common St",CHEF,US,118.09,120.58
-fail,fail,pass,pass,fail,fail,fail,2,fail,Alliant Energy Corporation - Common St,LNT,US,70.23,78.89
-fail,fail,pass,pass,fail,pass,fail,3,fail,Ameren Corporation Common Stock,AEE,US,107.99,118.44
-fail,fail,pass,pass,fail,fail,fail,2,fail,Alliance Laundry Holdings Inc. Common ,ALH,US,25.51,28.26
-fail,fail,pass,pass,pass,fail,fail,3,fail,"CACI International, Inc. Class A Commo",CACI,US,722.74,742.27
-fail,fail,pass,pass,pass,fail,fail,3,fail,"Corpay, Inc. Common Stock",CPAY,US,465.71,480.01
-pass,fail,pass,pass,pass,unknown,fail,4,fail,Okeanis Eco Tankers Corp. Common Stock,ECO,US,94.82,102.66
-fail,fail,pass,pass,fail,pass,fail,3,fail,Emera Incorporated Common Shares,EMA,US,51.16,55.55
-unknown,fail,pass,pass,fail,fail,fail,2,fail,Madison Square Garden Entertainment Co,MSGE,US,81.15,90.5
-pass,fail,pass,pass,fail,pass,fail,4,fail,"National Presto Industries, Inc. Commo",NPK,US,152.15,170.12
-pass,pass,pass,pass,pass,fail,fail,5,fail,Tenet Healthcare Corporation Common St,THC,US,306.51,315.75
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE1721,1721.T,JP,5957.0,6217.21
+unknown,unknown,pass,pass,fail,unknown,fail,2,fail,Biglari Holdings Inc. Class B Common S,BH,US,424.91,429.43
+pass,unknown,pass,pass,pass,unknown,fail,4,fail,NHN,181710.KS,KR,84500.0,89189.1
+fail,fail,pass,pass,pass,fail,fail,3,fail,"The Chefs' Warehouse, Inc. - Common St",CHEF,US,116.28,120.58
+fail,fail,pass,pass,fail,fail,fail,2,fail,Alliant Energy Corporation - Common St,LNT,US,69.65,78.89
+fail,fail,pass,pass,fail,pass,fail,3,fail,Ameren Corporation Common Stock,AEE,US,107.31,118.44
+fail,fail,pass,pass,fail,fail,fail,2,fail,Alliance Laundry Holdings Inc. Common ,ALH,US,24.9,28.26
+fail,fail,pass,pass,pass,fail,fail,3,fail,"CACI International, Inc. Class A Commo",CACI,US,719.45,742.27
+fail,fail,pass,pass,pass,fail,fail,3,fail,"Corpay, Inc. Common Stock",CPAY,US,461.87,480.01
+pass,fail,pass,pass,pass,unknown,fail,4,fail,Okeanis Eco Tankers Corp. Common Stock,ECO,US,96.16,102.66
+fail,fail,pass,pass,fail,pass,fail,3,fail,Emera Incorporated Common Shares,EMA,US,50.75,55.55
+pass,pass,pass,pass,pass,fail,fail,5,fail,Tenet Healthcare Corporation Common St,THC,US,304.44,315.75
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE1721,1721.T,JP,5987.0,6217.21
 pass,pass,pass,pass,pass,unknown,fail,5,fail,TSE7552,7552.T,JP,6810.0,7327.32
 unknown,fail,pass,pass,pass,unknown,fail,3,fail,TSE6062,6062.T,JP,1943.0,1973.97
 fail,fail,pass,pass,pass,unknown,fail,3,fail,TSE4746,4746.T,JP,1958.0,2171.17
@@ -22,130 +19,133 @@ fail,fail,pass,pass,pass,pass,fail,4,fail,TSE4768,4768.T,JP,4295.0,4522.52
 pass,fail,pass,pass,fail,pass,fail,4,fail,TSE8697,8697.T,JP,2271.0,2365.86
 pass,fail,pass,pass,fail,pass,fail,4,fail,TSE8012,8012.T,JP,1267.0,1310.81
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE6947,6947.T,JP,5690.0,6106.1
-pass,fail,pass,pass,pass,pass,fail,5,fail,TSE2384,2384.T,JP,5960.0,6066.06
+pass,fail,pass,pass,pass,pass,fail,5,fail,TSE2384,2384.T,JP,6020.0,6066.06
+fail,unknown,pass,pass,pass,unknown,fail,3,fail,Talen Energy Corporation - Common Stoc,TLN,US,432.75,450.45
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE4114,4114.T,JP,2597.5,2728.23
-fail,fail,pass,pass,fail,fail,fail,2,fail,Jones Lang LaSalle Incorporated Common,JLL,US,353.77,394.23
-fail,fail,pass,pass,fail,pass,fail,3,fail,"Safety Insurance Group, Inc. - Common ",SAFT,US,104.37,103.85
+fail,fail,pass,pass,fail,fail,fail,2,fail,Jones Lang LaSalle Incorporated Common,JLL,US,352.44,394.23
+fail,fail,pass,pass,pass,pass,fail,4,fail,McKesson Corporation Common Stock,MCK,US,1093.0,1114.25
+fail,fail,pass,pass,fail,pass,fail,3,fail,"Safety Insurance Group, Inc. - Common ",SAFT,US,104.34,103.85
+fail,pass,pass,pass,pass,pass,fail,5,fail,"Cardinal Health, Inc. Common Stock",CAH,US,280.96,284.14
 fail,unknown,pass,pass,pass,unknown,fail,3,fail,TSE8070,8070.T,JP,1281.0,1307.31
-unknown,unknown,pass,pass,pass,unknown,fail,3,fail,"F5, Inc. - Common Stock",FFIV,US,465.82,478.73
-fail,unknown,pass,unknown,fail,unknown,fail,1,fail,Strategy Inc - Variable Rate Series A ,STRC,US,99.21,99.4
-fail,fail,pass,pass,fail,pass,fail,3,fail,FedEx Corporation Common Stock,FDX,US,310.75,342.03
+unknown,unknown,pass,pass,pass,unknown,fail,3,fail,"F5, Inc. - Common Stock",FFIV,US,466.28,478.73
+fail,unknown,pass,unknown,fail,unknown,fail,1,fail,Strategy Inc - Variable Rate Series A ,STRC,US,99.3,99.4
+fail,fail,pass,pass,fail,pass,fail,3,fail,FedEx Corporation Common Stock,FDX,US,308.42,342.03
 fail,fail,pass,pass,pass,pass,fail,4,fail,TSE3762,3762.T,JP,3750.0,3753.75
 unknown,fail,pass,pass,pass,unknown,fail,3,fail,TSE9658,9658.T,JP,1686.0,1681.68
-unknown,unknown,pass,pass,fail,fail,fail,2,fail,"BridgeBio Pharma, Inc. - Common Stock",BBIO,US,85.68,92.34
-fail,fail,pass,pass,fail,fail,fail,2,fail,Ferguson Enterprises Inc. Common Stock,FERG,US,238.9,268.11
+unknown,unknown,pass,pass,fail,fail,fail,2,fail,"BridgeBio Pharma, Inc. - Common Stock",BBIO,US,85.1,92.34
 fail,pass,pass,pass,fail,unknown,fail,3,fail,TSE6371,6371.T,JP,2760.0,2774.77
-fail,fail,pass,pass,fail,pass,fail,3,fail,General Motors Company - Common Stock,GM,US,90.63,92.38
-pass,unknown,pass,pass,pass,unknown,fail,4,fail,"Ooma, Inc. Common Stock",OOMA,US,25.68,26.1
-fail,fail,pass,pass,fail,fail,fail,2,fail,Allegion plc Ordinary Shares,ALLE,US,182.42,192.67
-fail,fail,pass,pass,fail,fail,fail,2,fail,Restaurant Brands International Inc. C,QSR,US,80.21,82.0
-fail,fail,pass,pass,fail,pass,fail,3,fail,"Yum! Brands, Inc.",YUM,US,165.16,168.85
+pass,pass,pass,pass,pass,pass,fail,6,fail,药明康德,603259.SS,CN,162.49,171.37
+fail,fail,pass,pass,fail,pass,fail,3,fail,General Motors Company - Common Stock,GM,US,90.31,92.38
+pass,unknown,pass,pass,pass,unknown,fail,4,fail,"Ooma, Inc. Common Stock",OOMA,US,25.23,26.1
+fail,fail,pass,pass,fail,fail,fail,2,fail,Allegion plc Ordinary Shares,ALLE,US,180.2,192.67
+fail,fail,pass,pass,fail,fail,fail,2,fail,Restaurant Brands International Inc. C,QSR,US,79.68,82.0
+fail,fail,pass,pass,fail,pass,fail,3,fail,"Yum! Brands, Inc.",YUM,US,163.78,168.85
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE6454,6454.T,JP,1789.0,1942.94
-fail,fail,pass,fail,fail,unknown,fail,1,fail,ICBC,1398.HK,HK,8.01,8.04
-pass,fail,pass,pass,pass,pass,fail,5,fail,Shopify Inc. - Class A Subordinate Vot,SHOP,US,176.06,181.06
-fail,fail,pass,pass,fail,pass,fail,3,fail,Southern Company (The) Common Stock,SO,US,93.27,98.96
-pass,fail,pass,pass,fail,fail,fail,3,fail,"Allison Transmission Holdings, Inc. Co",ALSN,US,123.83,134.79
-pass,fail,pass,pass,fail,fail,fail,3,fail,LandBridge Corporation Class A Common ,LB,US,84.83,89.79
-fail,fail,pass,fail,fail,pass,fail,2,fail,CITIC BANK,0998.HK,HK,8.52,8.58
-fail,fail,pass,pass,fail,pass,fail,3,fail,"WEC Energy Group, Inc. Common Stock",WEC,US,116.59,118.86
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE1899,1899.T,JP,4735.0,5025.02
-pass,pass,pass,pass,pass,pass,fail,6,fail,Palantir Technologies Inc. - Class A C,PLTR,US,212.92,211.18
-fail,fail,pass,pass,pass,fail,fail,3,fail,Anterix Inc. - Common Stock,ATEX,US,103.15,113.11
-fail,fail,pass,pass,fail,fail,fail,2,fail,Packaging Corporation of America Commo,PKG,US,229.91,256.07
-fail,fail,pass,pass,fail,pass,fail,3,fail,CSX Corporation - Common Stock,CSX,US,49.62,52.2
-fail,fail,pass,pass,fail,fail,fail,2,fail,US Foods Holding Corp. Common Stock,USFD,US,109.47,112.68
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE1941,1941.T,JP,5660.0,5575.57
-unknown,unknown,pass,pass,unknown,unknown,fail,2,fail,"National Healthcare Properties, Inc. -",NHP,US,17.41,17.36
-pass,fail,pass,pass,pass,pass,fail,5,fail,Tutor Perini Corporation Common Stock,TPC,US,102.27,102.08
-pass,pass,pass,pass,pass,fail,fail,5,fail,"Targa Resources, Inc. Common Stock",TRGP,US,318.68,312.0
-fail,fail,pass,pass,fail,fail,fail,2,fail,Vulcan Materials Company (Holding Comp,VMC,US,283.67,321.48
+fail,fail,pass,fail,fail,unknown,fail,1,fail,ICBC,1398.HK,HK,8.12,8.04
+pass,fail,pass,pass,fail,pass,fail,4,fail,Shopify Inc. - Class A Subordinate Vot,SHOP,US,172.11,181.06
+fail,fail,pass,pass,fail,pass,fail,3,fail,Southern Company (The) Common Stock,SO,US,92.63,98.96
+fail,pass,pass,pass,fail,unknown,fail,3,fail,"Skyward Specialty Insurance Group, Inc",SKWD,US,63.67,65.05
+pass,fail,pass,pass,fail,fail,fail,3,fail,"Allison Transmission Holdings, Inc. Co",ALSN,US,122.64,134.79
+pass,fail,pass,pass,fail,fail,fail,3,fail,LandBridge Corporation Class A Common ,LB,US,81.93,89.79
+fail,fail,pass,fail,fail,pass,fail,2,fail,CITIC BANK,0998.HK,HK,8.68,8.58
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE1899,1899.T,JP,4600.0,5025.02
+pass,pass,pass,pass,pass,pass,fail,6,fail,Palantir Technologies Inc. - Class A C,PLTR,US,210.54,211.18
+unknown,fail,pass,pass,pass,unknown,fail,3,fail,TS LINES,2510.HK,HK,13.84,14.61
+fail,fail,pass,pass,pass,fail,fail,3,fail,Anterix Inc. - Common Stock,ATEX,US,101.12,113.11
+fail,fail,pass,pass,fail,pass,fail,3,fail,CSX Corporation - Common Stock,CSX,US,49.15,52.2
+fail,fail,pass,pass,fail,fail,fail,2,fail,US Foods Holding Corp. Common Stock,USFD,US,107.89,112.68
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE1941,1941.T,JP,5610.0,5575.57
+unknown,unknown,pass,pass,unknown,unknown,fail,2,fail,"National Healthcare Properties, Inc. -",NHP,US,17.19,17.36
+pass,fail,pass,pass,pass,pass,fail,5,fail,Tutor Perini Corporation Common Stock,TPC,US,99.72,102.08
+pass,pass,pass,pass,pass,fail,fail,5,fail,"Targa Resources, Inc. Common Stock",TRGP,US,311.31,312.0
 fail,pass,pass,pass,pass,pass,fail,5,fail,TSE4373,4373.T,JP,1417.0,1378.38
-unknown,fail,pass,pass,fail,pass,fail,3,fail,The Magnum Ice Cream Company N.V. Ordi,MICC,US,19.72,20.3
+unknown,fail,pass,pass,fail,pass,fail,3,fail,The Magnum Ice Cream Company N.V. Ordi,MICC,US,19.64,20.3
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE9983,9983.T,JP,76500.0,86065.98
-unknown,fail,pass,pass,fail,pass,fail,3,fail,JNBY,3306.HK,HK,22.68,23.16
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE2579,2579.T,JP,4191.0,4664.66
+unknown,fail,pass,pass,fail,pass,fail,3,fail,JNBY,3306.HK,HK,22.98,23.16
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE2579,2579.T,JP,4234.0,4664.66
 fail,fail,pass,pass,fail,unknown,fail,2,fail,TSE9142,9142.T,JP,3904.0,4119.12
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE2809,2809.T,JP,4694.0,4841.84
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE2809,2809.T,JP,4712.0,4841.84
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE4045,4045.T,JP,1820.0,1860.36
-fail,fail,pass,pass,fail,pass,fail,3,fail,General Dynamics Corporation Common St,GD,US,382.86,386.99
-fail,fail,pass,pass,fail,pass,fail,3,fail,"Waste Management, Inc. Common Stock",WM,US,240.8,241.71
+fail,fail,pass,pass,fail,pass,fail,3,fail,General Dynamics Corporation Common St,GD,US,380.81,386.99
+fail,fail,pass,pass,fail,pass,fail,3,fail,"WEC Energy Group, Inc. Common Stock",WEC,US,116.0,117.46
+fail,fail,pass,pass,fail,pass,fail,3,fail,"Waste Management, Inc. Common Stock",WM,US,240.21,241.71
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE3543,3543.T,JP,3100.0,3123.12
 fail,fail,pass,pass,pass,unknown,fail,3,fail,TSE6737,6737.T,JP,3265.0,3188.18
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE8058,8058.T,JP,5283.0,5792.79
 fail,fail,pass,pass,fail,unknown,fail,2,fail,TSE9409,9409.T,JP,3580.0,3658.66
-fail,fail,pass,pass,pass,fail,fail,3,fail,Aramark Common Stock,ARMK,US,60.27,60.29
-fail,fail,pass,pass,fail,fail,fail,2,fail,Pinnacle West Capital Corporation Comm,PNW,US,99.1,106.88
+fail,fail,pass,pass,fail,fail,fail,2,fail,Aramark Common Stock,ARMK,US,59.46,60.29
+fail,fail,pass,pass,fail,fail,fail,2,fail,Pinnacle West Capital Corporation Comm,PNW,US,98.25,106.88
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE6501,6501.T,JP,6008.0,5818.81
-unknown,fail,pass,pass,fail,pass,fail,3,fail,"DuPont de Nemours, Inc. Common Stock",DD,US,151.81,156.12
-pass,fail,pass,pass,fail,pass,fail,4,fail,Pembina Pipeline Corp. Ordinary Shares,PBA,US,52.73,51.11
-fail,fail,pass,pass,unknown,fail,fail,2,fail,Versigent PLC Ordinary Shares,VGNT,US,47.91,48.87
-fail,fail,pass,pass,fail,pass,fail,3,fail,AFLAC Incorporated Common Stock,AFL,US,116.71,125.82
-fail,fail,pass,pass,fail,pass,fail,3,fail,Illinois Tool Works Inc. Common Stock,ITW,US,276.8,290.79
-fail,pass,pass,pass,fail,fail,fail,3,fail,Ralph Lauren Corporation Common Stock,RL,US,372.89,404.36
+unknown,fail,pass,pass,fail,pass,fail,3,fail,"DuPont de Nemours, Inc. Common Stock",DD,US,150.28,156.12
+pass,fail,pass,pass,fail,pass,fail,4,fail,Pembina Pipeline Corp. Ordinary Shares,PBA,US,52.22,51.11
+fail,fail,pass,pass,unknown,fail,fail,2,fail,Versigent PLC Ordinary Shares,VGNT,US,46.3,48.87
+fail,fail,pass,pass,fail,pass,fail,3,fail,AFLAC Incorporated Common Stock,AFL,US,116.69,125.82
+fail,fail,pass,pass,fail,pass,fail,3,fail,Illinois Tool Works Inc. Common Stock,ITW,US,272.77,290.79
+fail,pass,pass,pass,fail,fail,fail,3,fail,Ralph Lauren Corporation Common Stock,RL,US,368.18,404.36
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE8194,8194.T,JP,2716.0,2730.73
 fail,fail,pass,pass,fail,unknown,fail,2,fail,TSE9274,9274.T,JP,1156.0,1143.14
-fail,fail,pass,pass,fail,pass,fail,3,fail,Duke Energy Corporation (Holding Compa,DUK,US,127.99,128.89
-fail,fail,pass,pass,fail,fail,fail,2,fail,Essent Group Ltd. Common Shares,ESNT,US,64.09,68.83
+fail,fail,pass,pass,fail,pass,fail,3,fail,Duke Energy Corporation (Holding Compa,DUK,US,127.08,128.89
+fail,fail,pass,pass,fail,fail,fail,2,fail,Essent Group Ltd. Common Shares,ESNT,US,64.07,68.83
 unknown,pass,pass,pass,fail,unknown,fail,3,fail,TSE8086,8086.T,JP,1588.0,1686.18
-unknown,fail,pass,pass,pass,fail,fail,3,fail,"Protagonist Therapeutics, Inc. - Commo",PTGX,US,148.07,153.87
-pass,unknown,pass,pass,pass,unknown,fail,4,fail,Himalaya Shipping Ltd. Common Shares,HSHP,US,17.7,18.71
+unknown,fail,pass,pass,fail,fail,fail,2,fail,"Protagonist Therapeutics, Inc. - Commo",PTGX,US,144.79,153.87
+pass,unknown,pass,pass,pass,unknown,fail,4,fail,Himalaya Shipping Ltd. Common Shares,HSHP,US,17.68,18.71
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE6420,6420.T,JP,3890.0,3843.84
-fail,fail,pass,pass,fail,fail,fail,2,fail,Performance Food Group Company Common ,PFGC,US,111.38,112.32
+fail,fail,pass,pass,fail,fail,fail,2,fail,Performance Food Group Company Common ,PFGC,US,109.55,112.32
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE8053,8053.T,JP,1723.5,1857.86
-fail,fail,pass,pass,fail,fail,fail,2,fail,Curbline Properties Corp. Common Stock,CURB,US,29.02,30.71
-fail,fail,pass,pass,fail,fail,fail,2,fail,Willis Towers Watson Public Limited Co,WTW,US,354.15,345.25
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE2875,2875.T,JP,11075.0,11831.82
-fail,pass,pass,pass,fail,pass,fail,4,fail,"HCI Group, Inc. Common Stock",HCI,US,179.02,200.6
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE1860,1860.T,JP,1583.0,1586.08
-unknown,unknown,pass,pass,unknown,unknown,fail,2,fail,Avalyn Pharma Inc. - common stock,AVLN,US,35.57,38.24
-unknown,unknown,pass,pass,fail,pass,fail,3,fail,"Liberty Live Holdings, Inc. - Series A",LLYVA,US,111.56,108.71
-pass,pass,pass,pass,fail,pass,fail,5,fail,TSE7747,7747.T,JP,4168.0,4331.33
+fail,fail,pass,pass,fail,fail,fail,2,fail,Curbline Properties Corp. Common Stock,CURB,US,28.57,30.71
+fail,fail,pass,pass,fail,fail,fail,2,fail,Willis Towers Watson Public Limited Co,WTW,US,351.32,345.25
+unknown,fail,pass,pass,pass,unknown,fail,3,fail,SITC,1308.HK,HK,46.66,49.75
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE2875,2875.T,JP,11165.0,11831.82
+fail,pass,pass,pass,fail,pass,fail,4,fail,"HCI Group, Inc. Common Stock",HCI,US,178.61,200.6
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE1860,1860.T,JP,1586.0,1586.08
+unknown,unknown,pass,pass,unknown,unknown,fail,2,fail,Avalyn Pharma Inc. - common stock,AVLN,US,35.06,38.24
+unknown,unknown,pass,pass,fail,pass,fail,3,fail,"Liberty Live Holdings, Inc. - Series A",LLYVA,US,108.57,108.71
+pass,pass,pass,pass,pass,pass,fail,6,fail,TSE7747,7747.T,JP,4168.0,4331.33
+pass,fail,pass,pass,pass,unknown,fail,4,fail,"International Seaways, Inc. Common Sto",INSW,US,117.76,120.08
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE4547,4547.T,JP,4645.0,4794.79
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE4041,4041.T,JP,4125.0,3993.99
-fail,fail,pass,pass,fail,fail,fail,2,fail,Atmos Energy Corporation Common Stock,ATO,US,164.58,182.82
-fail,fail,fail,pass,fail,fail,fail,1,fail,CNA Financial Corporation Common Stock,CNA,US,46.79,52.91
-fail,fail,pass,pass,fail,unknown,fail,2,fail,"Equinix, Inc. - Common Stock",EQIX,US,1064.84,1070.57
+fail,fail,pass,pass,fail,fail,fail,2,fail,Atmos Energy Corporation Common Stock,ATO,US,163.6,182.82
+fail,fail,fail,pass,fail,fail,fail,1,fail,CNA Financial Corporation Common Stock,CNA,US,46.6,52.91
+fail,fail,pass,pass,fail,unknown,fail,2,fail,"Equinix, Inc. - Common Stock",EQIX,US,1049.22,1070.57
 fail,pass,pass,pass,pass,pass,fail,5,fail,TSE7236,7236.T,JP,1622.0,1550.55
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE9401,9401.T,JP,6672.0,6416.41
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE9531,9531.T,JP,7223.0,7559.55
-pass,unknown,pass,pass,unknown,unknown,fail,3,fail,The Elmet Group Co. - Common Stock,ELMT,US,22.99,24.13
-unknown,fail,pass,pass,pass,fail,fail,3,fail,"Rhythm Pharmaceuticals, Inc. - Common ",RYTM,US,127.94,122.32
-fail,pass,pass,pass,fail,fail,fail,3,fail,NCR Atleos Corporation Common Stock,NATL,US,50.16,48.55
-pass,fail,pass,pass,fail,fail,fail,3,fail,"TKO Group Holdings, Inc. Class A Commo",TKO,US,224.36,215.7
-unknown,fail,pass,pass,pass,pass,fail,4,fail,Zeta Global Holdings Corp. Class A Com,ZETA,US,36.41,37.31
-unknown,unknown,pass,unknown,fail,unknown,fail,1,fail,TSE1577,1577.T,JP,59270.0,58948.89
+pass,unknown,pass,pass,unknown,unknown,fail,3,fail,The Elmet Group Co. - Common Stock,ELMT,US,22.48,24.13
+unknown,fail,pass,pass,pass,fail,fail,3,fail,"Rhythm Pharmaceuticals, Inc. - Common ",RYTM,US,128.0,122.32
+fail,pass,pass,pass,fail,fail,fail,3,fail,NCR Atleos Corporation Common Stock,NATL,US,50.01,48.55
+pass,fail,pass,pass,fail,fail,fail,3,fail,"TKO Group Holdings, Inc. Class A Commo",TKO,US,220.12,215.7
+unknown,fail,pass,pass,pass,pass,fail,4,fail,Zeta Global Holdings Corp. Class A Com,ZETA,US,36.48,37.31
+unknown,unknown,pass,unknown,fail,unknown,fail,1,fail,TSE1577,1577.T,JP,59740.0,58948.89
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE7984,7984.T,JP,891.0,923.92
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE4658,4658.T,JP,1758.0,1683.68
-fail,fail,pass,pass,fail,pass,fail,3,fail,"Penske Automotive Group, Inc. Common S",PAG,US,213.42,214.69
+fail,fail,pass,pass,fail,pass,fail,3,fail,"Penske Automotive Group, Inc. Common S",PAG,US,212.7,214.69
 fail,fail,pass,pass,pass,unknown,fail,3,fail,TSE6238,6238.T,JP,1879.0,1859.86
 fail,fail,pass,pass,fail,unknown,fail,2,fail,TSE7921,7921.T,JP,1532.0,1533.2
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE7988,7988.T,JP,2700.0,2629.63
-fail,fail,pass,pass,fail,pass,fail,3,fail,"Franklin Electric Co., Inc. - Common S",FELE,US,99.08,109.43
-fail,fail,pass,pass,fail,unknown,fail,2,fail,TSE6013,6013.T,JP,3550.0,3563.56
-unknown,unknown,pass,pass,pass,fail,fail,3,fail,"Guardant Health, Inc. - Common Stock",GH,US,173.77,180.17
-fail,pass,pass,pass,fail,pass,fail,4,fail,South Bow Corporation Common Shares,SOBO,US,36.72,36.79
+fail,fail,pass,pass,fail,pass,fail,3,fail,"Franklin Electric Co., Inc. - Common S",FELE,US,97.58,109.43
+unknown,fail,pass,pass,fail,unknown,fail,2,fail,TSE6013,6013.T,JP,3550.0,3563.56
+unknown,unknown,pass,pass,pass,fail,fail,3,fail,"Guardant Health, Inc. - Common Stock",GH,US,174.37,180.17
+fail,pass,pass,pass,fail,pass,fail,4,fail,South Bow Corporation Common Shares,SOBO,US,36.08,36.79
 fail,pass,pass,pass,pass,unknown,fail,4,fail,TSE7803,7803.T,JP,525.0,532.53
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE4812,4812.T,JP,2849.0,2762.76
 unknown,fail,pass,pass,fail,pass,fail,3,fail,TSE4088,4088.T,JP,2879.0,3108.1
-fail,fail,pass,pass,fail,pass,fail,3,fail,Fortis Inc. Common Shares,FTS,US,58.71,58.12
+fail,fail,pass,pass,fail,pass,fail,3,fail,Fortis Inc. Common Shares,FTS,US,58.01,58.12
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE3407,3407.T,JP,1647.5,1794.79
-fail,fail,pass,pass,fail,pass,fail,3,fail,CME Group Inc. - Class A Common Stock,CME,US,324.22,309.71
-fail,fail,pass,pass,pass,pass,fail,4,fail,"Life Time Group Holdings, Inc. Common ",LTH,US,43.56,47.37
-fail,fail,pass,pass,fail,fail,fail,2,fail,"Republic Services, Inc. Common Stock",RSG,US,251.16,243.46
+fail,fail,pass,pass,fail,pass,fail,3,fail,CME Group Inc. - Class A Common Stock,CME,US,323.8,309.71
+fail,fail,pass,pass,pass,pass,fail,4,fail,"Life Time Group Holdings, Inc. Common ",LTH,US,42.78,47.37
+fail,fail,pass,pass,fail,fail,fail,2,fail,"Republic Services, Inc. Common Stock",RSG,US,250.05,243.46
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE5101,5101.T,JP,7565.0,7797.79
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE4401,4401.T,JP,4373.0,4799.79
-fail,fail,pass,pass,unknown,pass,fail,3,fail,Ethos Technologies Inc. - Class A Comm,LIFE,US,45.57,46.91
-unknown,pass,pass,pass,fail,pass,fail,4,fail,"Copa Holdings, S.A. Class A Common Sto",CPA,US,158.99,152.82
-pass,fail,pass,pass,pass,pass,fail,5,fail,Nucor Corporation Common Stock,NUE,US,278.15,270.29
+fail,fail,pass,pass,unknown,pass,fail,3,fail,Ethos Technologies Inc. - Class A Comm,LIFE,US,45.31,46.91
+unknown,pass,pass,pass,fail,pass,fail,4,fail,"Copa Holdings, S.A. Class A Common Sto",CPA,US,156.44,152.82
+fail,fail,pass,pass,fail,pass,fail,3,fail,Johnson & Johnson Common Stock,JNJ,US,257.09,272.63
+pass,fail,pass,pass,pass,pass,fail,5,fail,Nucor Corporation Common Stock,NUE,US,273.97,270.29
 fail,fail,pass,pass,fail,unknown,fail,2,fail,TSE6381,6381.T,JP,1842.0,1896.89
 unknown,fail,pass,pass,fail,pass,fail,3,fail,TSE8424,8424.T,JP,4261.0,4477.47
 fail,pass,pass,pass,pass,pass,fail,5,fail,TSE2820,2820.T,JP,4130.0,4184.18
-fail,fail,pass,pass,fail,pass,fail,3,fail,Chubb Limited  Common Stock,CB,US,364.23,360.2
-fail,fail,pass,pass,pass,fail,fail,3,fail,Liberty Media Corporation - Series A C,FWONA,US,108.52,106.63
-fail,fail,pass,pass,fail,fail,fail,2,fail,NiSource Inc Common Stock,NI,US,42.97,46.04
-fail,fail,pass,pass,fail,pass,fail,3,fail,"Ryder System, Inc. Common Stock",R,US,275.09,287.29
-fail,pass,pass,pass,pass,pass,fail,5,fail,Aveanna Healthcare Holdings Inc. - Com,AVAH,US,13.39,13.76
-fail,pass,pass,pass,fail,pass,fail,4,fail,"Autoliv, Inc. Common Stock",ALV,US,117.57,123.54
-pass,pass,pass,pass,fail,pass,fail,5,fail,Heico Corporation Common Stock,HEI,US,347.15,352.34
-pass,pass,pass,pass,fail,pass,unknown,5,fail,瑞芯微,603893.SS,CN,212.05,234.67
-fail,fail,pass,pass,fail,pass,fail,3,fail,Canadian National Railway Company Comm,CNI,US,123.85,128.19
+fail,fail,pass,pass,fail,pass,fail,3,fail,Chubb Limited  Common Stock,CB,US,363.74,360.2
+fail,fail,pass,pass,pass,fail,fail,3,fail,Liberty Media Corporation - Series A C,FWONA,US,108.01,106.63
+fail,fail,pass,pass,fail,pass,fail,3,fail,Enterprise Products Partners L.P. Comm,EPD,US,37.61,38.72
+fail,fail,pass,pass,fail,fail,fail,2,fail,NiSource Inc Common Stock,NI,US,42.63,46.04
+fail,fail,pass,pass,fail,pass,fail,3,fail,"Ryder System, Inc. Common Stock",R,US,270.43,287.29
+fail,pass,pass,pass,pass,pass,fail,5,fail,Aveanna Healthcare Holdings Inc. - Com,AVAH,US,12.84,13.76
