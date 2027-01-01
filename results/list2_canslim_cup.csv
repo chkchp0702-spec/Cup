@@ -41,16 +41,16 @@ fail,fail,pass,pass,fail,fail,fail,2,fail,Allegion plc Ordinary Shares,ALLE,US,1
 fail,fail,pass,pass,fail,fail,fail,2,fail,Restaurant Brands International Inc. C,QSR,US,79.68,82.0
 fail,fail,pass,pass,fail,pass,fail,3,fail,"Yum! Brands, Inc.",YUM,US,163.78,168.85
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE6454,6454.T,JP,1789.0,1942.94
-fail,fail,pass,fail,fail,unknown,fail,1,fail,ICBC,1398.HK,HK,8.12,8.04
+fail,fail,pass,fail,fail,unknown,fail,1,fail,ICBC,1398.HK,HK,8.11,8.04
 pass,fail,pass,pass,fail,pass,fail,4,fail,Shopify Inc. - Class A Subordinate Vot,SHOP,US,172.11,181.06
 fail,fail,pass,pass,fail,pass,fail,3,fail,Southern Company (The) Common Stock,SO,US,92.63,98.96
 fail,pass,pass,pass,fail,unknown,fail,3,fail,"Skyward Specialty Insurance Group, Inc",SKWD,US,63.67,65.05
 pass,fail,pass,pass,fail,fail,fail,3,fail,"Allison Transmission Holdings, Inc. Co",ALSN,US,122.64,134.79
 pass,fail,pass,pass,fail,fail,fail,3,fail,LandBridge Corporation Class A Common ,LB,US,81.93,89.79
-fail,fail,pass,fail,fail,pass,fail,2,fail,CITIC BANK,0998.HK,HK,8.68,8.58
+fail,fail,pass,fail,fail,pass,fail,2,fail,CITIC BANK,0998.HK,HK,8.64,8.58
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE1899,1899.T,JP,4600.0,5025.02
 pass,pass,pass,pass,pass,pass,fail,6,fail,Palantir Technologies Inc. - Class A C,PLTR,US,210.54,211.18
-unknown,fail,pass,pass,pass,unknown,fail,3,fail,TS LINES,2510.HK,HK,13.84,14.61
+unknown,fail,pass,pass,pass,unknown,fail,3,fail,TS LINES,2510.HK,HK,13.87,14.61
 fail,fail,pass,pass,pass,fail,fail,3,fail,Anterix Inc. - Common Stock,ATEX,US,101.12,113.11
 fail,fail,pass,pass,fail,pass,fail,3,fail,CSX Corporation - Common Stock,CSX,US,49.15,52.2
 fail,fail,pass,pass,fail,fail,fail,2,fail,US Foods Holding Corp. Common Stock,USFD,US,107.89,112.68
@@ -61,7 +61,7 @@ pass,pass,pass,pass,pass,fail,fail,5,fail,"Targa Resources, Inc. Common Stock",T
 fail,pass,pass,pass,pass,pass,fail,5,fail,TSE4373,4373.T,JP,1417.0,1378.38
 unknown,fail,pass,pass,fail,pass,fail,3,fail,The Magnum Ice Cream Company N.V. Ordi,MICC,US,19.64,20.3
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE9983,9983.T,JP,76500.0,86065.98
-unknown,fail,pass,pass,fail,pass,fail,3,fail,JNBY,3306.HK,HK,22.98,23.16
+unknown,fail,pass,pass,fail,pass,fail,3,fail,JNBY,3306.HK,HK,23.08,23.16
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE2579,2579.T,JP,4234.0,4664.66
 fail,fail,pass,pass,fail,unknown,fail,2,fail,TSE9142,9142.T,JP,3904.0,4119.12
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE2809,2809.T,JP,4712.0,4841.84
@@ -94,7 +94,7 @@ fail,fail,pass,pass,fail,fail,fail,2,fail,Performance Food Group Company Common 
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE8053,8053.T,JP,1723.5,1857.86
 fail,fail,pass,pass,fail,fail,fail,2,fail,Curbline Properties Corp. Common Stock,CURB,US,28.57,30.71
 fail,fail,pass,pass,fail,fail,fail,2,fail,Willis Towers Watson Public Limited Co,WTW,US,351.32,345.25
-unknown,fail,pass,pass,pass,unknown,fail,3,fail,SITC,1308.HK,HK,46.66,49.75
+unknown,fail,pass,pass,pass,unknown,fail,3,fail,SITC,1308.HK,HK,46.92,49.75
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE2875,2875.T,JP,11165.0,11831.82
 fail,pass,pass,pass,fail,pass,fail,4,fail,"HCI Group, Inc. Common Stock",HCI,US,178.61,200.6
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE1860,1860.T,JP,1586.0,1586.08
